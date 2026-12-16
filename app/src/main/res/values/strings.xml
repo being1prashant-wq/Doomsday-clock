@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Doomsday Widget</string>
+    <string name="widget_description">Live continuous Chronometer countdown widget with Glassmorphism, AMOLED, Neon, and Minimal themes.</string>
+    <string name="default_countdown_title">Doomsday</string>
+    <string name="expired_badge_label">ZERO HOUR REACHED</string>
+    <string name="expired_subtitle">Countdown complete · Tap to reset target</string>
+    <string name="days_label_singular">DAY LEFT</string>
+    <string name="days_label_plural">DAYS LEFT</string>
+    <string name="days_short_suffix">D</string>
+    <string name="live_chronometer_label">LIVE CHRONOMETER</string>
+    <string name="config_screen_title">Configure Widget</string>
+    <string name="save_widget_button">Apply to Widget</string>
+    <string name="reset_default_button">Reset to 17 Dec 2026 IST</string>
+    <string name="pin_widget_button">Pin Widget to Home Screen</string>
+</resources>

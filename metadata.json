@@ -1,0 +1,6 @@
+{
+  "name": "Doomsday Widget",
+  "description": "Continuous homescreen countdown widget powered by native Android Chronometer with custom themes, sizes, and target scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
